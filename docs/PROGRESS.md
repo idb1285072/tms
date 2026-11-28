@@ -10,7 +10,7 @@
 | Phase | Total | ✅ Done | 🔲 Remaining |
 |---|---|---|---|
 | P1 — Setup & Context Engineering | 10 | 10 | 0 |
-| P2 — Requirements & Architecture | 20 | 19 | 1 |
+| P2 — Requirements & Architecture | 20 | 20 | 0 |
 | P3 — UI Shell & Scaffolding | 17 | 0 | 17 |
 | P4 — Auth Slice | 11 | 0 | 11 |
 | P4 — Storage Slice | 9 | 0 | 9 |
@@ -22,7 +22,7 @@
 | P5 — Agent Skills | 3 | 0 | 3 |
 | P6 — QA & Offline Audit | 11 | 0 | 11 |
 | P7 — Packaging & Release | 8 | 0 | 8 |
-| **TOTAL** | **120** | **29 (24%)** | **91** |
+| **TOTAL** | **120** | **30 (25%)** | **90** |
 
 ---
 
@@ -43,14 +43,14 @@
 
 ---
 
-## Phase 2 — Requirements & Architecture Specs 🔄 (19/20 Done)
+## Phase 2 — Requirements & Architecture Specs ✅ COMPLETE (Frozen v1.0.0)
 
 | ID | Jira | Task | Status | Completed |
 |---|---|---|---|---|
 | MC-201..MC-208 | SCRUM-19..26 | `docs/PRD.md` (PR #1) | ✅ Done | 2026-11-28 |
 | MC-209..MC-213 | SCRUM-27..31 | `docs/ARCHITECTURE.md` (PR #2 & PR #4) | ✅ Done | 2026-11-28 |
 | MC-214..MC-219 | SCRUM-32..37 | `docs/SCHEMA.sql` (PR #3) | ✅ Done | 2026-11-28 |
-| MC-220 | SCRUM-38 | Review & freeze all Phase 2 spec documents | 🔲 To Do | — |
+| MC-220 | SCRUM-38 | Review & freeze all Phase 2 spec documents | ✅ Done | 2026-11-28 |
 
 ---
 

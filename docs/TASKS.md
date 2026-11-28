@@ -12,7 +12,7 @@
 | Epic | Jira Key | Status |
 |---|---|---|
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
-| Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | 🔄 19/20 Done (Pending Freeze `SCRUM-38`) |
+| Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | 🔲 To Do |
 | Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔲 To Do |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
@@ -63,7 +63,7 @@
 | MC-217 | SCRUM-35 | Schema: `student_progress` table | P0 | ✅ Done | PR #3 |
 | MC-218 | SCRUM-36 | Schema: `sync_queue` table | P0 | ✅ Done | PR #3 |
 | MC-219 | SCRUM-37 | Schema: Row-Level Security (RLS) policies for all tables | P0 | ✅ Done | PR #3 |
-| MC-220 | SCRUM-38 | Review & freeze all Phase 2 spec documents | P0 | 🔲 To Do | Manual review gate |
+| MC-220 | SCRUM-38 | Review & freeze all Phase 2 spec documents | P0 | ✅ Done | Frozen v1.0.0 |
 
 ---
 

@@ -1,6 +1,6 @@
 # System Architecture — Master Cottage App
 
-**Document Status:** Draft (Phase 2 — Pending Freeze `MC-220`)
+**Document Status:** FROZEN (v1.0.0 — Single Source of Truth)
 **Version:** 1.0.0
 **Jira Coverage:** `MC-209` (`SCRUM-27`) through `MC-213` (`SCRUM-31`)
 
