@@ -29,10 +29,11 @@ This is an offline-first EdTech application (Web + Capacitor Android APK) for Ba
 2. **GitHub PAT Never in Client:** The GitHub Personal Access Token for the private content repo MUST only exist server-side in a Supabase Edge Function. The client app never holds the PAT.
 3. **Budget Android Optimization:** UI must be designed mobile-first for `360x800px` budget Android screens with generous touch targets and a sticky above-keyboard custom coding symbol toolbar (`< > / = " ' : ; ( ) { } [ ] Tab`).
 4. **Offline Device-Locked Auth:** Student access relies on a teacher-approved, device-locked signed JWT (ES256) verified locally without internet connectivity.
-5. **Source of Truth:** Once created and frozen in Phase 2, `docs/PRD.md`, `docs/ARCHITECTURE.md`, and `docs/SCHEMA.sql` are the single source of truth for all implementation phases.
+5. **Enterprise Quality, Security & Performance:** Zero `any` in TypeScript, Zod validation at all boundaries, zero secrets in client/APK, sandboxed `<iframe>` without `allow-same-origin`, R8/ProGuard + `usesCleartextTraffic="false"` on Android, and strict route-level code splitting for 60fps on budget Androids.
+6. **Source of Truth:** Once created and frozen in Phase 2, `docs/PRD.md`, `docs/ARCHITECTURE.md`, and `docs/SCHEMA.sql` are the single source of truth for all implementation phases.
 
 ## Working Conventions
 - Build in isolated vertical slices (1 feature per focused task/thread).
 - Never introduce external network calls inside student lab components.
 - Content is always read from local IndexedDB/SQLite — never fetched from GitHub at runtime.
-- Keep `AGENTS.md` lean; follow scoped rules in `.agents/rules/` when working on storage, database, mobile UI, offline lab engines, or content store.
+- Keep `AGENTS.md` lean; follow scoped rules in `.agents/rules/` (`code-quality.md`, `security.md`, `offline-storage.md`, `database.md`, `mobile-ui.md`, `offline-labs.md`, `content-store.md`).
