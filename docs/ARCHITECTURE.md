@@ -90,3 +90,18 @@
   - When `input()` is called, the UI opens a clean non-blocking modal dialog; submitting the value resolves the pending input promise/buffer and resumes Python execution seamlessly—including inside `for` and `while` loops.
 - **Output Capture:**
   - `stdout` and `stderr` stream into the mobile bottom output pane with a `Clear` and `Stop` (worker terminate) control.
+
+---
+
+## 6. Enterprise Security & Performance Hardening
+
+### Security Controls
+- **Edge Function Boundary:** All Supabase Edge Functions validate inputs with `zod`, verify JWT + `approval_status` + `device_id`, and enforce path allowlists in `content-proxy` (`^(packs|templates)/[a-z0-9/_-]+\.json$`) to prevent path traversal.
+- **Zero-Secret Client:** `GITHUB_CONTENT_PAT`, `SUPABASE_SERVICE_ROLE_KEY`, and ES256 private key live strictly in Supabase Secrets.
+- **Sandbox & CSP:** HTML/CSS/JS lab uses `<iframe sandbox="allow-scripts">` (never `allow-same-origin`). KaTeX runs with `trust: false`. Vercel serves strict CSP headers (`script-src 'self' 'wasm-unsafe-eval'`).
+- **Android Release:** `usesCleartextTraffic="false"`, `allowBackup="false"`, R8/ProGuard enabled (`minifyEnabled true`), and WebView debugging disabled in release builds.
+
+### Performance Budgets (Budget Android `360x800px`)
+- **Initial JS Bundle (Home route):** `< 120 KB` gzipped (CodeMirror 6, MicroPython WASM, and KaTeX are lazy-loaded per tab).
+- **Cold Boot to Interactive:** `< 1.5s` on mid/low-end Android WebView (reading exclusively from local SQLite/IndexedDB).
+- **UI Rendering:** 60fps scroll/transitions (GPU-composited `transform`/`opacity` only; no `backdrop-blur` on scrolling lists).
