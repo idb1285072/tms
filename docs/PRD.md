@@ -1,6 +1,6 @@
 # Product Requirements Document (PRD) — Master Cottage App
 
-**Document Status:** Draft (Phase 2 — Pending Freeze `MC-220`)
+**Document Status:** FROZEN (v1.0.0 — Single Source of Truth)
 **Version:** 1.0.0
 **Target Platforms:** Web (Vercel static) & Android APK (Capacitor, `360x800px` budget Android)
 **Jira Coverage:** `MC-201` (`SCRUM-19`) through `MC-208` (`SCRUM-26`)

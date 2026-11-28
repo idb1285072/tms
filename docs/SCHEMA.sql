@@ -1,5 +1,5 @@
 -- Master Cottage App — Supabase PostgreSQL Schema
--- Document Status: Draft (Phase 2 — Pending Freeze MC-220)
+-- Document Status: FROZEN (v1.0.0 — Single Source of Truth)
 -- Jira Coverage: MC-214 (SCRUM-32) through MC-219 (SCRUM-37)
 -- Note: Educational content packs live in the private GitHub repo (master-cottage-content), NOT in PostgreSQL.
 
