@@ -17,7 +17,7 @@
 | Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | ✅ Done (7/7 Slices) |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | ✅ Done |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔄 Automated QA Done (6/11; Physical Device Audit Pending) |
-| Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
+| Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔄 Release Config & CI Ready (1/8) |
 
 ---
 
@@ -216,7 +216,7 @@
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
 | MC-701 | SCRUM-117 | Generate Android release keystore (never commit to repo) | P0 | 🔲 To Do | |
-| MC-702 | SCRUM-118 | Configure `build.gradle` for release signing + R8/ProGuard | P0 | 🔲 To Do | |
+| MC-702 | SCRUM-118 | Configure `build.gradle` for release signing + R8/ProGuard | P0 | ✅ Done | PR #19 (`keystore.properties`) |
 | MC-703 | SCRUM-119 | Build & sign release APK (`./gradlew assembleRelease`) | P0 | 🔲 To Do | |
 | MC-704 | SCRUM-120 | Upload signed APK to GitHub Releases (v1.0.0) | P0 | 🔲 To Do | |
 | MC-705 | SCRUM-121 | Deploy web app to Vercel (free tier, static Vite build) | P0 | 🔲 To Do | |

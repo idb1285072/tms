@@ -21,8 +21,8 @@
 | P4 — Exams Slice | 5 | 5 | 0 |
 | P5 — Agent Skills | 3 | 3 | 0 |
 | P6 — QA & Offline Audit | 11 | 6 | 5 |
-| P7 — Packaging & Release | 8 | 0 | 8 |
-| **TOTAL** | **120** | **107 (89%)** | **13** |
+| P7 — Packaging & Release | 8 | 1 | 7 |
+| **TOTAL** | **120** | **108 (90%)** | **12** |
 
 ---
 
