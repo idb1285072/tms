@@ -14,7 +14,7 @@
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
-| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 6/7 Done |
+| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | ✅ Done (7/7 Slices) |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
@@ -175,11 +175,11 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-471 | SCRUM-99 | Build Exam/Quiz screen (MCQ format) | P0 | 🔲 To Do | |
-| MC-472 | SCRUM-100 | Build exam timer component | P1 | 🔲 To Do | |
-| MC-473 | SCRUM-101 | Write exam attempt to local `sync_queue` immediately | P0 | 🔲 To Do | |
-| MC-474 | SCRUM-102 | Build exam results summary screen | P1 | 🔲 To Do | |
-| MC-475 | SCRUM-103 | Sync completed exam results to Supabase when online | P1 | 🔲 To Do | |
+| MC-471 | SCRUM-99 | Build Exam/Quiz screen (MCQ format) | P0 | ✅ Done | PR #16 |
+| MC-472 | SCRUM-100 | Build exam timer component | P1 | ✅ Done | PR #16 |
+| MC-473 | SCRUM-101 | Write exam attempt to local `sync_queue` immediately | P0 | ✅ Done | PR #16 |
+| MC-474 | SCRUM-102 | Build exam results summary screen | P1 | ✅ Done | PR #16 |
+| MC-475 | SCRUM-103 | Sync completed exam results to Supabase when online | P1 | ✅ Done | PR #16 |
 
 ---
 
