@@ -14,9 +14,13 @@
   "dependencies": {
     "@capacitor/android": "^8.6.3",
     "@capacitor/core": "^8.6.3",
+    "@capacitor/device": "^8.0.3",
+    "@capacitor/preferences": "^8.0.1",
     "@fontsource/hind-siliguri": "^5.1.0",
     "@fontsource/jetbrains-mono": "^5.1.0",
     "@fontsource/plus-jakarta-sans": "^5.1.0",
+    "@supabase/supabase-js": "^2.119.2",
+    "jose": "^6.2.18",
     "lucide-react": "^0.468.0",
     "npm": "^12.2.3",
     "react": "^18.3.1",

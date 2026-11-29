@@ -12,7 +12,7 @@
 | P1 — Setup & Context Engineering | 10 | 10 | 0 |
 | P2 — Requirements & Architecture | 20 | 20 | 0 |
 | P3 — UI Shell & Scaffolding | 17 | 17 | 0 |
-| P4 — Auth Slice | 11 | 0 | 11 |
+| P4 — Auth Slice | 11 | 11 | 0 |
 | P4 — Storage Slice | 9 | 0 | 9 |
 | P4 — HTML/JS Lab Slice | 8 | 0 | 8 |
 | P4 — Python WASM Slice | 7 | 0 | 7 |
@@ -22,7 +22,7 @@
 | P5 — Agent Skills | 3 | 0 | 3 |
 | P6 — QA & Offline Audit | 11 | 0 | 11 |
 | P7 — Packaging & Release | 8 | 0 | 8 |
-| **TOTAL** | **120** | **47 (39%)** | **73** |
+| **TOTAL** | **120** | **58 (48%)** | **62** |
 
 ---
 
