@@ -18,11 +18,11 @@
 | P4 — Python WASM Slice | 7 | 7 | 0 |
 | P4 — Grammar Slice | 6 | 6 | 0 |
 | P4 — Math Slice | 5 | 5 | 0 |
-| P4 — Exams Slice | 5 | 0 | 5 |
+| P4 — Exams Slice | 5 | 5 | 0 |
 | P5 — Agent Skills | 3 | 0 | 3 |
 | P6 — QA & Offline Audit | 11 | 0 | 11 |
 | P7 — Packaging & Release | 8 | 0 | 8 |
-| **TOTAL** | **120** | **93 (78%)** | **27** |
+| **TOTAL** | **120** | **98 (82%)** | **22** |
 
 ---
 
