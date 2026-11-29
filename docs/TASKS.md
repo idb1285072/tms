@@ -14,7 +14,7 @@
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
-| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 2/7 Done |
+| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 3/7 Done |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
@@ -129,14 +129,14 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-431 | SCRUM-73 | Build ICT Lab screen layout (split pane: editor top, output bottom) | P0 | 🔲 To Do | Lazy-loaded route |
-| MC-432 | SCRUM-74 | Integrate CodeMirror 6 editor (HTML/CSS/JS modes) | P0 | 🔲 To Do | |
-| MC-433 | SCRUM-75 | Build sandboxed `<iframe srcdoc>` runner | P0 | 🔲 To Do | `sandbox="allow-scripts"` only |
-| MC-434 | SCRUM-76 | Build `console.log/warn/error` interceptor → mobile output pane | P0 | 🔲 To Do | Validate `postMessage` source/schema |
-| MC-435 | SCRUM-77 | Bundle local sample assets (`logo.png`, etc.) in `public/` | P1 | 🔲 To Do | |
-| MC-436 | SCRUM-78 | Build HSC HTML table tag validator (`<table>`, colspan, rowspan) | P1 | 🔲 To Do | |
-| MC-437 | SCRUM-79 | Load ICT question packs from local storage with templates | P0 | 🔲 To Do | |
-| MC-438 | SCRUM-80 | Wire sticky symbol toolbar to CodeMirror 6 editor cursor | P0 | 🔲 To Do | |
+| MC-431 | SCRUM-73 | Build ICT Lab screen layout (split pane: editor top, output bottom) | P0 | ✅ Done | PR #12 |
+| MC-432 | SCRUM-74 | Integrate CodeMirror 6 editor (HTML/CSS/JS modes) | P0 | ✅ Done | PR #12 |
+| MC-433 | SCRUM-75 | Build sandboxed `<iframe srcdoc>` runner | P0 | ✅ Done | PR #12 |
+| MC-434 | SCRUM-76 | Build `console.log/warn/error` interceptor → mobile output pane | P0 | ✅ Done | PR #12 |
+| MC-435 | SCRUM-77 | Bundle local sample assets (`logo.png`, etc.) in `public/` | P1 | ✅ Done | PR #12 |
+| MC-436 | SCRUM-78 | Build HSC HTML table tag validator (`<table>`, colspan, rowspan) | P1 | ✅ Done | PR #12 |
+| MC-437 | SCRUM-79 | Load ICT question packs from local storage with templates | P0 | ✅ Done | PR #12 |
+| MC-438 | SCRUM-80 | Wire sticky symbol toolbar to CodeMirror 6 editor cursor | P0 | ✅ Done | PR #12 |
 
 ### Slice 4 — ICT Lab: Offline Python WASM Runner
 
