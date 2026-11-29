@@ -12,15 +12,6 @@ interface MicroPythonInstance {
   registerJsModule: (name: string, mod: Record<string, unknown>) => void;
 }
 
-interface MicroPythonModule {
-  loadMicroPython: (options: {
-    url?: string;
-    stdout?: (line: string) => void;
-    stderr?: (line: string) => void;
-    linebuffer?: boolean;
-  }) => Promise<MicroPythonInstance>;
-}
-
 let cachedInstance: MicroPythonInstance | null = null;
 let activeStdout: (line: string) => void = () => undefined;
 let activeStderr: (line: string) => void = () => undefined;
@@ -31,8 +22,7 @@ async function getMicroPython(): Promise<MicroPythonInstance> {
     return cachedInstance;
   }
 
-  const modUrl = '/wasm/micropython.mjs';
-  const mod = (await import(/* @vite-ignore */ modUrl)) as MicroPythonModule;
+  const mod = await import('@micropython/micropython-webassembly-pyscript');
 
   const instance = await mod.loadMicroPython({
     url: '/wasm/micropython.wasm',
@@ -83,16 +73,26 @@ export async function runPythonCode({
   }
 
   const runnerScript = `
+import sys
 import mc_bridge
+class _McInputCancelled(BaseException):
+    pass
+
 async def __mc_input__(prompt=""):
     if prompt:
         print(prompt, end="")
-    val = await mc_bridge.ask_input(str(prompt))
+    try:
+        val = await mc_bridge.ask_input(str(prompt))
+    except Exception:
+        raise _McInputCancelled()
     print(val)
     return val
 
 ${prepared}
-await __mc_main__()
+try:
+    await __mc_main__()
+except _McInputCancelled:
+    print("\\n[Input cancelled]", file=sys.stderr)
 `;
   await mp.runPythonAsync(runnerScript);
 }
