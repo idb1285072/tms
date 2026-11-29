@@ -1,5 +1,7 @@
 import { lazy } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { StudentGuard } from './components/StudentGuard';
+import { AuthProvider } from './components/AuthProvider';
 import { AppShell } from './layouts/AppShell';
 import { TeacherShell } from './layouts/TeacherShell';
 
@@ -17,23 +19,53 @@ const TeacherDashboardPage = lazy(() =>
 
 export function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route element={<AppShell />}>
-          <Route index element={<HomePage />} />
-          <Route path="ict" element={<IctLabPage />} />
-          <Route path="grammar" element={<GrammarPage />} />
-          <Route path="math" element={<MathPage />} />
-          <Route path="exams" element={<ExamsPage />} />
-          <Route path="profile" element={<ProfileSyncPage />} />
-        </Route>
+    <AuthProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route element={<AppShell />}>
+            <Route index element={<HomePage />} />
+            <Route
+              path="ict"
+              element={
+                <StudentGuard>
+                  <IctLabPage />
+                </StudentGuard>
+              }
+            />
+            <Route
+              path="grammar"
+              element={
+                <StudentGuard>
+                  <GrammarPage />
+                </StudentGuard>
+              }
+            />
+            <Route
+              path="math"
+              element={
+                <StudentGuard>
+                  <MathPage />
+                </StudentGuard>
+              }
+            />
+            <Route
+              path="exams"
+              element={
+                <StudentGuard>
+                  <ExamsPage />
+                </StudentGuard>
+              }
+            />
+            <Route path="profile" element={<ProfileSyncPage />} />
+          </Route>
 
-        <Route path="teacher" element={<TeacherShell />}>
-          <Route index element={<TeacherDashboardPage />} />
-        </Route>
+          <Route path="teacher" element={<TeacherShell />}>
+            <Route index element={<TeacherDashboardPage />} />
+          </Route>
 
-        <Route path="*" element={<Navigate to="/" replace />} />
-      </Routes>
-    </BrowserRouter>
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </BrowserRouter>
+    </AuthProvider>
   );
 }

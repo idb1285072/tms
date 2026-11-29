@@ -14,7 +14,7 @@
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
-| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔲 To Do |
+| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 1/7 Done |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
@@ -99,17 +99,17 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-401 | SCRUM-53 | Device fingerprint capture (`@capacitor/device` + web fallback) | P0 | 🔲 To Do | |
-| MC-402 | SCRUM-54 | Build Student sign-up screen (captures `device_id`) | P0 | 🔲 To Do | Zod form validation |
-| MC-403 | SCRUM-55 | Build Student login screen | P0 | 🔲 To Do | |
-| MC-404 | SCRUM-56 | Build `PendingApproval` screen shown after sign-up | P0 | 🔲 To Do | |
-| MC-405 | SCRUM-57 | Implement Supabase Auth (email/password) | P0 | 🔲 To Do | |
-| MC-406 | SCRUM-58 | Build Teacher Approval table UI (approve / suspend students) | P0 | 🔲 To Do | |
-| MC-407 | SCRUM-59 | Supabase Edge Function: approve student & mint ES256 offline JWT | P0 | 🔲 To Do | Zod validation, caller role check |
-| MC-408 | SCRUM-60 | Local JWT verification (bundled public key, offline `jose`) | P0 | 🔲 To Do | Verify `exp`, `iss`, `aud`, `device_id` |
-| MC-409 | SCRUM-61 | Implement JWT + `device_id` mismatch rejection | P0 | 🔲 To Do | Locks lab routes immediately |
-| MC-410 | SCRUM-62 | Teacher: assign student to batch | P1 | 🔲 To Do | |
-| MC-411 | SCRUM-63 | Build `Profile/Sync` tab — approval status & sync button | P0 | 🔲 To Do | |
+| MC-401 | SCRUM-53 | Device fingerprint capture (`@capacitor/device` + web fallback) | P0 | ✅ Done | PR #10 |
+| MC-402 | SCRUM-54 | Build Student sign-up screen (captures `device_id`) | P0 | ✅ Done | PR #10 |
+| MC-403 | SCRUM-55 | Build Student login screen | P0 | ✅ Done | PR #10 |
+| MC-404 | SCRUM-56 | Build `PendingApproval` screen shown after sign-up | P0 | ✅ Done | PR #10 |
+| MC-405 | SCRUM-57 | Implement Supabase Auth (email/password) | P0 | ✅ Done | PR #10 |
+| MC-406 | SCRUM-58 | Build Teacher Approval table UI (approve / suspend students) | P0 | ✅ Done | PR #10 |
+| MC-407 | SCRUM-59 | Supabase Edge Function: approve student & mint ES256 offline JWT | P0 | ✅ Done | PR #10 |
+| MC-408 | SCRUM-60 | Local JWT verification (bundled public key, offline `jose`) | P0 | ✅ Done | PR #10 |
+| MC-409 | SCRUM-61 | Implement JWT + `device_id` mismatch rejection | P0 | ✅ Done | PR #10 |
+| MC-410 | SCRUM-62 | Teacher: assign student to batch | P1 | ✅ Done | PR #10 |
+| MC-411 | SCRUM-63 | Build `Profile/Sync` tab — approval status & sync button | P0 | ✅ Done | PR #10 |
 
 ### Slice 2 — Content Proxy, Pack Downloader & Offline Storage
 
