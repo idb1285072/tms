@@ -3,6 +3,7 @@ import { EditorState } from '@codemirror/state';
 import { EditorView, keymap } from '@codemirror/view';
 import { defaultKeymap, history, historyKeymap } from '@codemirror/commands';
 import { html } from '@codemirror/lang-html';
+import { python } from '@codemirror/lang-python';
 import { oneDark } from '@codemirror/theme-one-dark';
 
 export interface CodeEditorHandle {
@@ -11,12 +12,13 @@ export interface CodeEditorHandle {
 
 interface CodeEditorProps {
   value: string;
+  language?: 'html' | 'python';
   onChange: (nextValue: string) => void;
 }
 
 /** Lightweight CodeMirror 6 editor tailored for 360px mobile screens. */
 export const CodeEditor = forwardRef<CodeEditorHandle, CodeEditorProps>(function CodeEditor(
-  { value, onChange },
+  { value, language = 'html', onChange },
   ref
 ) {
   const hostRef = useRef<HTMLDivElement | null>(null);
@@ -28,12 +30,13 @@ export const CodeEditor = forwardRef<CodeEditorHandle, CodeEditorProps>(function
     const host = hostRef.current;
     if (!host) return;
 
+    const langExtension = language === 'python' ? python() : html();
     const state = EditorState.create({
       doc: value,
       extensions: [
         history(),
         keymap.of([...defaultKeymap, ...historyKeymap]),
-        html(),
+        langExtension,
         oneDark,
         EditorView.lineWrapping,
         EditorView.theme({
@@ -55,9 +58,9 @@ export const CodeEditor = forwardRef<CodeEditorHandle, CodeEditorProps>(function
       view.destroy();
       viewRef.current = null;
     };
-    // Mount editor once; external template switches sync via the effect below.
+    // Recreate editor when language mode switches; doc changes sync via the effect below.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [language]);
 
   useEffect(() => {
     const view = viewRef.current;

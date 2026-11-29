@@ -14,7 +14,7 @@
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
-| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 3/7 Done |
+| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 4/7 Done |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
@@ -142,13 +142,13 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-441 | SCRUM-81 | Bundle MicroPython WASM (~300 KB) in `public/wasm/` | P0 | 🔲 To Do | |
-| MC-442 | SCRUM-82 | Build Python WASM loader (lazy, cached after first load) | P0 | 🔲 To Do | |
-| MC-443 | SCRUM-83 | Build non-blocking `input()` modal bridge (async JS ↔ WASM) | P0 | 🔲 To Do | No `window.prompt()` |
-| MC-444 | SCRUM-84 | Build Python output pane (stdout + stderr display) | P0 | 🔲 To Do | |
-| MC-445 | SCRUM-85 | Add HSC ICT pre-loaded Python program templates | P1 | 🔲 To Do | |
-| MC-446 | SCRUM-86 | Wire Python tab in ICT Lab to WASM runner | P0 | 🔲 To Do | |
-| MC-447 | SCRUM-87 | Test Python `input()` loops on Android WebView (Capacitor) | P0 | 🔲 To Do | |
+| MC-441 | SCRUM-81 | Bundle MicroPython WASM (~300 KB) in `public/wasm/` | P0 | ✅ Done | PR #13 |
+| MC-442 | SCRUM-82 | Build Python WASM loader (lazy, cached after first load) | P0 | ✅ Done | PR #13 |
+| MC-443 | SCRUM-83 | Build non-blocking `input()` modal bridge (async JS ↔ WASM) | P0 | ✅ Done | PR #13 |
+| MC-444 | SCRUM-84 | Build Python output pane (stdout + stderr display) | P0 | ✅ Done | PR #13 |
+| MC-445 | SCRUM-85 | Add HSC ICT pre-loaded Python program templates | P1 | ✅ Done | PR #13 |
+| MC-446 | SCRUM-86 | Wire Python tab in ICT Lab to WASM runner | P0 | ✅ Done | PR #13 |
+| MC-447 | SCRUM-87 | Test Python `input()` loops on Android WebView (Capacitor) | P0 | ✅ Done | PR #13 |
 
 ### Slice 5 — Grammar Module
 
