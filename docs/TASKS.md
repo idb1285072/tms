@@ -14,7 +14,7 @@
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
-| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 5/7 Done |
+| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 6/7 Done |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
@@ -165,11 +165,11 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-461 | SCRUM-94 | Bundle KaTeX CSS + fonts locally via npm | P0 | 🔲 To Do | |
-| MC-462 | SCRUM-95 | Build Math module screen with KaTeX rendering | P0 | 🔲 To Do | `trust: false` |
-| MC-463 | SCRUM-96 | Build step-by-step hint unlock component | P0 | 🔲 To Do | |
-| MC-464 | SCRUM-97 | Load math question packs from local storage | P0 | 🔲 To Do | |
-| MC-465 | SCRUM-98 | Track hint usage and completion per question locally | P1 | 🔲 To Do | |
+| MC-461 | SCRUM-94 | Bundle KaTeX CSS + fonts locally via npm | P0 | ✅ Done | PR #15 |
+| MC-462 | SCRUM-95 | Build Math module screen with KaTeX rendering | P0 | ✅ Done | PR #15 (`trust: false`) |
+| MC-463 | SCRUM-96 | Build step-by-step hint unlock component | P0 | ✅ Done | PR #15 |
+| MC-464 | SCRUM-97 | Load math question packs from local storage | P0 | ✅ Done | PR #15 |
+| MC-465 | SCRUM-98 | Track hint usage and completion per question locally | P1 | ✅ Done | PR #15 |
 
 ### Slice 7 — Exams Module
 
