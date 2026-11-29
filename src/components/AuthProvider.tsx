@@ -64,7 +64,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     // 2. If online and Supabase is configured, sync live profile/token
     try {
-      const supabase = getSupabaseClient();
+      const supabase = await getSupabaseClient();
       const { data } = await supabase.auth.getUser();
       if (!data.user) {
         if (!handledLocally) {
