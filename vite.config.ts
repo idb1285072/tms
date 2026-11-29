@@ -4,6 +4,9 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  optimizeDeps: {
+    exclude: ['@micropython/micropython-webassembly-pyscript'],
+  },
   test: {
     environment: 'jsdom',
     globals: true,
