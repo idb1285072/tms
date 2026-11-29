@@ -14,7 +14,7 @@
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
-| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 4/7 Done |
+| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 5/7 Done |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
@@ -154,12 +154,12 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-451 | SCRUM-88 | Build Grammar module screen | P0 | 🔲 To Do | |
-| MC-452 | SCRUM-89 | Build fill-in-the-blank drill component | P0 | 🔲 To Do | |
-| MC-453 | SCRUM-90 | Build sentence transformation drill component | P0 | 🔲 To Do | |
-| MC-454 | SCRUM-91 | Load grammar packs from local SQLite/IndexedDB | P0 | 🔲 To Do | |
-| MC-455 | SCRUM-92 | Track per-drill completion and score locally | P1 | 🔲 To Do | |
-| MC-456 | SCRUM-93 | Add drill progress bar and result screen | P1 | 🔲 To Do | |
+| MC-451 | SCRUM-88 | Build Grammar module screen | P0 | ✅ Done | PR #14 |
+| MC-452 | SCRUM-89 | Build fill-in-the-blank drill component | P0 | ✅ Done | PR #14 |
+| MC-453 | SCRUM-90 | Build sentence transformation drill component | P0 | ✅ Done | PR #14 |
+| MC-454 | SCRUM-91 | Load grammar packs from local SQLite/IndexedDB | P0 | ✅ Done | PR #14 |
+| MC-455 | SCRUM-92 | Track per-drill completion and score locally | P1 | ✅ Done | PR #14 |
+| MC-456 | SCRUM-93 | Add drill progress bar and result screen | P1 | ✅ Done | PR #14 |
 
 ### Slice 6 — Math Module
 
