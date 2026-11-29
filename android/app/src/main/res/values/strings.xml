@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Master Cottage</string>
+    <string name="title_activity_main">Master Cottage</string>
+    <string name="package_name">com.mastercottage.app</string>
+    <string name="custom_url_scheme">com.mastercottage.app</string>
+</resources>
