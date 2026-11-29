@@ -14,7 +14,7 @@
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
-| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 1/7 Done |
+| Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔄 Slice 2/7 Done |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
@@ -115,15 +115,15 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-421 | SCRUM-64 | Supabase Edge Function: `content-proxy` (GitHub PAT server-side) | P0 | 🔲 To Do | Zod, path allowlist, JWT + rate limit |
-| MC-422 | SCRUM-65 | Create private GitHub content repo `master-cottage-content` | P0 | 🔲 To Do | With `manifest.json` |
-| MC-423 | SCRUM-66 | Add sample packs (1 ICT, 1 Grammar, 1 Math chapter) | P1 | 🔲 To Do | |
-| MC-424 | SCRUM-67 | Build unified `StorageAdapter` (IndexedDB + SQLite) | P0 | 🔲 To Do | Zod-validated reads, typed `AppError` |
-| MC-425 | SCRUM-68 | Build `manifest.json` fetcher (version + SHA256 compare) | P0 | 🔲 To Do | |
-| MC-426 | SCRUM-69 | Build pack downloader (fetches diff only, saves locally) | P0 | 🔲 To Do | |
-| MC-427 | SCRUM-70 | Build `sync_queue` local writer (queues offline attempts) | P0 | 🔲 To Do | Client UUID `idempotency_key` |
-| MC-428 | SCRUM-71 | Build background sync uploader (idempotent, conflict-safe) | P1 | 🔲 To Do | |
-| MC-429 | SCRUM-72 | Build `SyncScreen` UI — downloaded packs & sync progress | P1 | 🔲 To Do | |
+| MC-421 | SCRUM-64 | Supabase Edge Function: `content-proxy` (GitHub PAT server-side) | P0 | ✅ Done | PR #11 |
+| MC-422 | SCRUM-65 | Create private GitHub content repo `master-cottage-content` | P0 | ✅ Done | PR #11 |
+| MC-423 | SCRUM-66 | Add sample packs (1 ICT, 1 Grammar, 1 Math chapter) | P1 | ✅ Done | PR #11 |
+| MC-424 | SCRUM-67 | Build unified `StorageAdapter` (IndexedDB + SQLite) | P0 | ✅ Done | PR #11 |
+| MC-425 | SCRUM-68 | Build `manifest.json` fetcher (version + SHA256 compare) | P0 | ✅ Done | PR #11 |
+| MC-426 | SCRUM-69 | Build pack downloader (fetches diff only, saves locally) | P0 | ✅ Done | PR #11 |
+| MC-427 | SCRUM-70 | Build `sync_queue` local writer (queues offline attempts) | P0 | ✅ Done | PR #11 |
+| MC-428 | SCRUM-71 | Build background sync uploader (idempotent, conflict-safe) | P1 | ✅ Done | PR #11 |
+| MC-429 | SCRUM-72 | Build `SyncScreen` UI — downloaded packs & sync progress | P1 | ✅ Done | PR #11 |
 
 ### Slice 3 — ICT Lab: Offline HTML/CSS/JS Sandbox
 
