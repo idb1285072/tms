@@ -15,14 +15,14 @@
 | P4 — Auth Slice | 11 | 11 | 0 |
 | P4 — Storage Slice | 9 | 9 | 0 |
 | P4 — HTML/JS Lab Slice | 8 | 8 | 0 |
-| P4 — Python WASM Slice | 7 | 0 | 7 |
+| P4 — Python WASM Slice | 7 | 7 | 0 |
 | P4 — Grammar Slice | 6 | 0 | 6 |
 | P4 — Math Slice | 5 | 0 | 5 |
 | P4 — Exams Slice | 5 | 0 | 5 |
 | P5 — Agent Skills | 3 | 0 | 3 |
 | P6 — QA & Offline Audit | 11 | 0 | 11 |
 | P7 — Packaging & Release | 8 | 0 | 8 |
-| **TOTAL** | **120** | **75 (63%)** | **45** |
+| **TOTAL** | **120** | **82 (68%)** | **38** |
 
 ---
 
