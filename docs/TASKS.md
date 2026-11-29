@@ -15,7 +15,7 @@
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
 | Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | ✅ Done (7/7 Slices) |
-| Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
+| Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | ✅ Done |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
 
@@ -187,9 +187,9 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-501 | SCRUM-104 | Write `.agents/skills/digitize-board-questions/SKILL.md` | P1 | 🔲 To Do | JSON schema + LaTeX rules |
-| MC-502 | SCRUM-105 | Write `.agents/skills/build-android-apk/SKILL.md` | P1 | 🔲 To Do | Full APK build & R8 sign commands |
-| MC-503 | SCRUM-106 | Write `.agents/skills/add-content-pack/SKILL.md` | P2 | 🔲 To Do | |
+| MC-501 | SCRUM-104 | Write `.agents/skills/digitize-board-questions/SKILL.md` | P1 | ✅ Done | PR #17 |
+| MC-502 | SCRUM-105 | Write `.agents/skills/build-android-apk/SKILL.md` | P1 | ✅ Done | PR #17 |
+| MC-503 | SCRUM-106 | Write `.agents/skills/add-content-pack/SKILL.md` | P2 | ✅ Done | PR #17 |
 
 ---
 
