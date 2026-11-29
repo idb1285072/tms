@@ -13,7 +13,7 @@
 |---|---|---|
 | Phase 1 — Project Setup & Context Engineering | `SCRUM-4` | ✅ Done |
 | Phase 2 — Requirements & Architecture Specs | `SCRUM-5` | ✅ Done (Frozen v1.0.0) |
-| Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | 🔲 To Do |
+| Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
 | Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | 🔲 To Do |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | 🔲 To Do |
 | Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
@@ -73,23 +73,23 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-301 | SCRUM-39 | Scaffold Vite + React + TypeScript project | P0 | 🔲 To Do | `npm create vite@latest` |
-| MC-315 | SCRUM-127 | Configure strict `tsconfig.json`, ESLint zero-warning gate, and Vitest runner | P0 | 🔲 To Do | Zero `any`, `noUncheckedIndexedAccess` |
-| MC-302 | SCRUM-40 | Install & configure Tailwind CSS | P0 | 🔲 To Do | Zero runtime CSS-in-JS |
-| MC-303 | SCRUM-41 | Install `lucide-react`, `@fontsource/*` fonts locally | P0 | 🔲 To Do | Zero CDN — all bundled |
-| MC-304 | SCRUM-42 | Install & configure Capacitor for Android | P0 | 🔲 To Do | `npx cap add android` |
-| MC-316 | SCRUM-128 | Configure `vercel.json` with strict CSP & security headers | P0 | 🔲 To Do | `script-src 'self' 'wasm-unsafe-eval'` |
-| MC-317 | SCRUM-129 | Harden `AndroidManifest.xml` (`usesCleartextTraffic=false`, `allowBackup=false`) & R8/ProGuard | P0 | 🔲 To Do | Release build security |
-| MC-305 | SCRUM-43 | Set up React Router with lazy-loaded routes | P0 | 🔲 To Do | Initial JS bundle `< 120 KB` gzipped |
-| MC-306 | SCRUM-44 | Build Student bottom navigation bar (6 tabs) | P0 | 🔲 To Do | Home, ICT Lab, Grammar, Math, Exams, Profile/Sync |
-| MC-307 | SCRUM-45 | Build Teacher/Admin dashboard shell layout | P0 | 🔲 To Do | Desktop-friendly |
-| MC-308 | SCRUM-46 | Build `AppShell` layout with `safe-area-inset-bottom` | P1 | 🔲 To Do | For notched Android phones |
-| MC-309 | SCRUM-47 | Build `OfflineStatusPill` component | P1 | 🔲 To Do | Online/Offline/Syncing state |
-| MC-310 | SCRUM-48 | Build sticky above-keyboard coding symbol toolbar | P0 | 🔲 To Do | `< > / = " ' : ; ( ) { } [ ] Tab` |
-| MC-311 | SCRUM-49 | Verify Student layout at 360×800px in browser preview | P0 | 🔲 To Do | `>= 44x44px` tap targets, no overflow |
-| MC-312 | SCRUM-50 | Verify Teacher dashboard at desktop viewport | P1 | 🔲 To Do | |
-| MC-313 | SCRUM-51 | Build `LoadingScreen` and `ErrorBoundary` components | P1 | 🔲 To Do | Per-tab error isolation |
-| MC-314 | SCRUM-52 | Set up global Tailwind design tokens (colors, spacing, radii) | P1 | 🔲 To Do | Premium simple aesthetic |
+| MC-301 | SCRUM-39 | Scaffold Vite + React + TypeScript project | P0 | ✅ Done | PR #7 |
+| MC-315 | SCRUM-127 | Configure strict `tsconfig.json`, ESLint zero-warning gate, and Vitest runner | P0 | ✅ Done | PR #7 |
+| MC-302 | SCRUM-40 | Install & configure Tailwind CSS | P0 | ✅ Done | PR #7 |
+| MC-303 | SCRUM-41 | Install `lucide-react`, `@fontsource/*` fonts locally | P0 | ✅ Done | PR #7 |
+| MC-304 | SCRUM-42 | Install & configure Capacitor for Android | P0 | ✅ Done | PR #9 |
+| MC-316 | SCRUM-128 | Configure `vercel.json` with strict CSP & security headers | P0 | ✅ Done | PR #7 |
+| MC-317 | SCRUM-129 | Harden `AndroidManifest.xml` (`usesCleartextTraffic=false`, `allowBackup=false`) & R8/ProGuard | P0 | ✅ Done | PR #9 |
+| MC-305 | SCRUM-43 | Set up React Router with lazy-loaded routes | P0 | ✅ Done | PR #8 |
+| MC-306 | SCRUM-44 | Build Student bottom navigation bar (6 tabs) | P0 | ✅ Done | PR #8 |
+| MC-307 | SCRUM-45 | Build Teacher/Admin dashboard shell layout | P0 | ✅ Done | PR #8 |
+| MC-308 | SCRUM-46 | Build `AppShell` layout with `safe-area-inset-bottom` | P1 | ✅ Done | PR #8 |
+| MC-309 | SCRUM-47 | Build `OfflineStatusPill` component | P1 | ✅ Done | PR #8 |
+| MC-310 | SCRUM-48 | Build sticky above-keyboard coding symbol toolbar | P0 | ✅ Done | PR #8 |
+| MC-311 | SCRUM-49 | Verify Student layout at 360×800px in browser preview | P0 | ✅ Done | PR #8 |
+| MC-312 | SCRUM-50 | Verify Teacher dashboard at desktop viewport | P1 | ✅ Done | PR #8 |
+| MC-313 | SCRUM-51 | Build `LoadingScreen` and `ErrorBoundary` components | P1 | ✅ Done | PR #8 |
+| MC-314 | SCRUM-52 | Set up global Tailwind design tokens (colors, spacing, radii) | P1 | ✅ Done | PR #8 |
 
 ---
 
