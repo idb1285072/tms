@@ -1,10 +1,10 @@
-import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import type { SupabaseClient } from '@supabase/supabase-js';
 import { AppError } from '../types/auth';
 
 let cachedClient: SupabaseClient | null = null;
 
-/** Returns a singleton Supabase client or throws a typed AppError if env vars are absent. */
-export function getSupabaseClient(): SupabaseClient {
+/** Lazy-loads @supabase/supabase-js on demand so offline cold boot stays under 120 KB. */
+export async function getSupabaseClient(): Promise<SupabaseClient> {
   if (cachedClient) {
     return cachedClient;
   }
@@ -19,6 +19,7 @@ export function getSupabaseClient(): SupabaseClient {
     );
   }
 
+  const { createClient } = await import('@supabase/supabase-js');
   cachedClient = createClient(url, anonKey, {
     auth: {
       persistSession: true,

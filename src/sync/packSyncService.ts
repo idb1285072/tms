@@ -12,7 +12,7 @@ import { getStorageAdapter, type StorageAdapter } from '../storage/storageAdapte
 export type ContentFetcher = (path: string, deviceId: string) => Promise<unknown>;
 
 async function fetchViaContentProxy(path: string, deviceId: string): Promise<unknown> {
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
   const res = await supabase.functions.invoke<unknown>('content-proxy', {
     body: { path, deviceId },
   });

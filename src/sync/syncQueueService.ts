@@ -40,7 +40,7 @@ export async function enqueueOfflineAttempt(
 export type QueueUploader = (items: SyncQueueItem[]) => Promise<void>;
 
 async function uploadToSupabase(items: SyncQueueItem[]): Promise<void> {
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
   const { error } = await supabase
     .from('sync_queue')
     .upsert(items, { onConflict: 'idempotency_key', ignoreDuplicates: true });

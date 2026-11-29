@@ -20,7 +20,7 @@ const ApproveResponseSchema = z.object({
 
 export async function signUpStudent(input: SignUpInput, deviceId: string): Promise<Profile> {
   const valid = SignUpInputSchema.parse(input);
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
 
   const { data, error } = await supabase.auth.signUp({
     email: valid.email,
@@ -52,7 +52,7 @@ export async function signUpStudent(input: SignUpInput, deviceId: string): Promi
 
 export async function signInUser(input: SignInInput): Promise<Profile> {
   const valid = SignInInputSchema.parse(input);
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
 
   const { data, error } = await supabase.auth.signInWithPassword({
     email: valid.email,
@@ -68,7 +68,7 @@ export async function signInUser(input: SignInInput): Promise<Profile> {
 
 export async function signOutUser(): Promise<void> {
   try {
-    const supabase = getSupabaseClient();
+    const supabase = await getSupabaseClient();
     await supabase.auth.signOut();
   } finally {
     await clearOfflineToken();
@@ -76,7 +76,7 @@ export async function signOutUser(): Promise<void> {
 }
 
 export async function fetchMyProfile(userId: string): Promise<Profile> {
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
   const { data, error } = await supabase
     .from('profiles')
     .select('id, full_name, role, batch_id, device_id, approval_status, expires_at')
@@ -91,7 +91,7 @@ export async function fetchMyProfile(userId: string): Promise<Profile> {
 }
 
 export async function fetchBatches(): Promise<Batch[]> {
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
   const { data, error } = await supabase
     .from('batches')
     .select('id, name, description, is_active')
@@ -105,7 +105,7 @@ export async function fetchBatches(): Promise<Batch[]> {
 }
 
 export async function fetchManagedStudents(): Promise<Profile[]> {
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
   const { data, error } = await supabase
     .from('profiles')
     .select('id, full_name, role, batch_id, device_id, approval_status, expires_at')
@@ -130,7 +130,7 @@ export interface ApproveStudentRequest {
 export async function manageStudentViaEdge(
   payload: ApproveStudentRequest
 ): Promise<{ profile: Profile; token?: string | undefined }> {
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
   const res = await supabase.functions.invoke<unknown>('approve-student', {
     body: payload,
   });
@@ -145,7 +145,7 @@ export async function manageStudentViaEdge(
 
 /** Fetches a fresh offline JWT for the currently logged-in approved student. */
 export async function refreshMyOfflineToken(): Promise<string> {
-  const supabase = getSupabaseClient();
+  const supabase = await getSupabaseClient();
   const res = await supabase.functions.invoke<unknown>('approve-student', {
     body: { action: 'refresh_self' },
   });
