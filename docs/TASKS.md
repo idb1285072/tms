@@ -16,7 +16,7 @@
 | Phase 3 — UI Shell & Component Scaffolding | `SCRUM-6` | ✅ Done |
 | Phase 4 — Feature Implementation (Slices) | `SCRUM-7` | ✅ Done (7/7 Slices) |
 | Phase 5 — Agent Skills & Content Tooling | `SCRUM-8` | ✅ Done |
-| Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔲 To Do |
+| Phase 6 — QA & Offline Verification | `SCRUM-9` | 🔄 Automated QA Done (6/11; Physical Device Audit Pending) |
 | Phase 7 — Packaging, Release & Distribution | `SCRUM-10` | 🔲 To Do |
 
 ---
@@ -197,17 +197,17 @@
 
 | ID | Jira | Task | Priority | Status | Notes |
 |---|---|---|---|---|---|
-| MC-601 | SCRUM-107 | Vitest unit tests — JWT verification (valid, expired, wrong device) | P0 | 🔲 To Do | |
-| MC-602 | SCRUM-108 | Vitest unit tests — sync queue (write, flush, idempotency) | P0 | 🔲 To Do | |
-| MC-603 | SCRUM-109 | Vitest unit tests — pack downloader (checksum match, skip unchanged) | P1 | 🔲 To Do | |
-| MC-604 | SCRUM-110 | Playwright integration tests — login → approval → pack download | P1 | 🔲 To Do | |
-| MC-605 | SCRUM-111 | Airplane Mode audit — install APK on real budget Android device | P0 | 🔲 To Do | |
-| MC-606 | SCRUM-112 | Airplane Mode: verify Grammar & Math drills load from local storage | P0 | 🔲 To Do | |
-| MC-607 | SCRUM-113 | Airplane Mode: verify Python WASM `input()` loops run offline | P0 | 🔲 To Do | |
-| MC-608 | SCRUM-114 | Airplane Mode: verify HTML/CSS/JS sandbox renders with local images | P0 | 🔲 To Do | |
-| MC-609 | SCRUM-115 | Airplane Mode: verify KaTeX math renders without network | P0 | 🔲 To Do | |
-| MC-610 | SCRUM-116 | Performance audit — 360×800px viewport, 60fps scroll & transitions | P1 | 🔲 To Do | `< 1.5s` cold boot |
-| MC-611 | SCRUM-130 | Enterprise security & bundle-budget audit (`< 120 KB` initial JS, zero secrets, CSP/sandbox) | P0 | 🔲 To Do | Pre-release gate |
+| MC-601 | SCRUM-107 | Vitest unit tests — JWT verification (valid, expired, wrong device) | P0 | ✅ Done | PR #10 & #18 |
+| MC-602 | SCRUM-108 | Vitest unit tests — sync queue (write, flush, idempotency) | P0 | ✅ Done | PR #11 & #18 |
+| MC-603 | SCRUM-109 | Vitest unit tests — pack downloader (checksum match, skip unchanged) | P1 | ✅ Done | PR #11 & #18 |
+| MC-604 | SCRUM-110 | Playwright integration tests — login → approval → pack download | P1 | ✅ Done | PR #18 (`tests/e2e/app.spec.ts`) |
+| MC-605 | SCRUM-111 | Airplane Mode audit — install APK on real budget Android device | P0 | 🔲 To Do | See `docs/AIRPLANE_MODE_AUDIT.md` |
+| MC-606 | SCRUM-112 | Airplane Mode: verify Grammar & Math drills load from local storage | P0 | 🔲 To Do | Physical device |
+| MC-607 | SCRUM-113 | Airplane Mode: verify Python WASM `input()` loops run offline | P0 | 🔲 To Do | Physical device |
+| MC-608 | SCRUM-114 | Airplane Mode: verify HTML/CSS/JS sandbox renders with local images | P0 | 🔲 To Do | Physical device |
+| MC-609 | SCRUM-115 | Airplane Mode: verify KaTeX math renders without network | P0 | 🔲 To Do | Physical device |
+| MC-610 | SCRUM-116 | Performance audit — 360×800px viewport, 60fps scroll & transitions | P1 | ✅ Done | PR #18 (`90.93 KB` initial JS) |
+| MC-611 | SCRUM-130 | Enterprise security & bundle-budget audit (`< 120 KB` initial JS, zero secrets, CSP/sandbox) | P0 | ✅ Done | PR #18 (`audit:enterprise`) |
 
 ---
 
