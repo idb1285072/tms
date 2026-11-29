@@ -23,12 +23,13 @@ test.describe('Master Cottage E2E & Mobile Audit', () => {
     expect(hasOverflow).toBe(false);
 
     // Verify all 6 student bottom tabs exist
+    const nav = page.getByRole('navigation', { name: /student navigation/i });
     for (const label of ['Home', 'ICT Lab', 'Grammar', 'Math', 'Exams', 'Profile']) {
-      await expect(page.getByRole('link', { name: label })).toBeVisible();
+      await expect(nav.getByRole('link', { name: label, exact: true })).toBeVisible();
     }
 
     // StudentGuard protects /ict when unauthenticated
-    await page.getByRole('link', { name: 'ICT Lab' }).click();
+    await nav.getByRole('link', { name: 'ICT Lab', exact: true }).click();
     await expect(page.getByRole('heading', { name: /Student Sign In/i })).toBeVisible();
 
     expect(externalRequests).toEqual([]);
